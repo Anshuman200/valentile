@@ -1,5 +1,6 @@
 'use client'
 
+import { celebrate } from '@/utils/celebrate'
 import { useState } from 'react'
 
 export default function Home() {
@@ -23,6 +24,7 @@ export default function Home() {
 
   const handleYesClick = () => {
     setYesClicked(true)
+    celebrate()
   }
 
   const messages = [
@@ -38,6 +40,12 @@ export default function Home() {
       return messages[attempts]
     }
     return "I'm not giving up! 💝"
+  }
+
+  const Footer = () => {
+    return (
+      <p className="absolute bottom-2 text-gray-600 text-[10px]">Made with ❤️ by Ansh</p>
+    )
   }
 
   if (yesClicked) {
@@ -90,6 +98,7 @@ export default function Home() {
             <span className="pulse-heart" style={{ animationDelay: '1.2s' }}>💕</span>
           </div>
         </div>
+        <Footer />
       </div>
     )
   }
@@ -165,6 +174,7 @@ export default function Home() {
         </div>
 
       </div>
+      <Footer />
     </div>
   )
 }
