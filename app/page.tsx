@@ -44,7 +44,7 @@ export default function Home() {
 
   const Footer = () => {
     return (
-      <p className="absolute bottom-2 text-gray-600 text-[10px]">Made with ❤️ by Ansh</p>
+      <p className="absolute bottom-2 text-gray-600 text-[10px]">Made with ❤️ by Vineet</p>
     )
   }
 
