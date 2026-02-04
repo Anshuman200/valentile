@@ -42,12 +42,6 @@ export default function Home() {
     return "I'm not giving up! 💝"
   }
 
-  const Footer = () => {
-    return (
-      <p className="absolute bottom-2 text-gray-600 text-[10px]">Made with ❤️ by Vineet</p>
-    )
-  }
-
   if (yesClicked) {
     return (
       <div className="min-h-screen flex items-center justify-center p-4 relative overflow-hidden">
@@ -98,7 +92,6 @@ export default function Home() {
             <span className="pulse-heart" style={{ animationDelay: '1.2s' }}>💕</span>
           </div>
         </div>
-        <Footer />
       </div>
     )
   }
@@ -174,7 +167,6 @@ export default function Home() {
         </div>
 
       </div>
-      <Footer />
     </div>
   )
 }
